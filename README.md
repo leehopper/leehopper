@@ -1,0 +1,1 @@
+I’m a Principal Engineer at [Liatrio](https://www.liatrio.ai/), where I lead technical delivery for enterprise clients. I work with engineering leaders to shape technical direction and build alongside their teams. Much of my work today focuses on how AI is changing the way engineering organizations build, ship, and maintain software.
